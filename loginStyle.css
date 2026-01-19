@@ -1,0 +1,50 @@
+body {
+    background: linear-gradient(135deg, #131921 0%, #0a0a0a 100%);
+    font-family: 'Amazon Ember', -apple-system, sans-serif;
+    min-height: 100vh;
+}
+
+.login-card {
+    max-width: 380px;
+    width: 100%;
+    background: #1a1a1a;
+    border-radius: 8px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+.login-input {
+    background: #2a2a2a !important;
+    border: 1px solid #404040 !important;
+    border-radius: 4px !important;
+    padding: 1rem !important;
+    font-size: 16px;
+    color: white !important;
+    transition: border-color 0.2s;
+}
+
+.login-input:focus {
+    border-color: #ffa724 !important;
+    box-shadow: 0 0 0 3px rgba(255,167,36,0.1) !important;
+    background: #333 !important;
+}
+
+.btn-warning {
+    background: linear-gradient(45deg, #ff9900, #ffb347);
+    border: none;
+    box-shadow: 0 2px 8px rgba(255,153,0,0.4);
+}
+
+.btn-warning:hover {
+    background: linear-gradient(45deg, #e68900, #ff9900);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(255,153,0,0.5);
+}
+
+.form-label {
+    color: #e0e0e0;
+}
+
+@media (max-width: 576px) {
+    .login-card { margin: 1rem; padding: 2rem 1.5rem; }
+}
